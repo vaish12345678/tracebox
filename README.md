@@ -24,6 +24,38 @@ TraceBox is a MERN-stack application that helps developers capture, inspect, deb
 | Real-time communication | Socket.IO |
 | HTTP forwarding | Axios |
 
+## Application Screenshots
+
+### 1. Dashboard
+
+The dashboard provides an overview of webhook endpoints, incoming requests, delivery statistics, and recent activity.
+
+![TraceBox Dashboard](docs/screenshots/dashboard.png)
+
+### 2. Webhook Endpoints
+
+View and manage webhook endpoints, including their receiving URLs and forwarding configuration.
+
+![TraceBox Endpoints](docs/screenshots/endpoints.png)
+
+### 3. Request Overview
+
+Inspect captured webhook requests, their forwarding status, and delivery information.
+
+![TraceBox Request Overview](docs/screenshots/request-overview.png)
+
+### 4. Request Payload
+
+View the captured request payload and inspect the JSON data received by TraceBox.
+
+![TraceBox Request Payload](docs/screenshots/request-payload.png)
+
+### 5. Retry Attempts
+
+Review delivery attempts, failed deliveries, automatic retries, and manual replays.
+
+![TraceBox Retry Attempts](docs/screenshots/retry-attempts.png)
+
 ## Architecture
 
 ```text
@@ -70,6 +102,14 @@ tracebox/
 │   │   └── utils/
 │   ├── .env.example
 │   └── package.json
+│
+├── docs/
+│   └── screenshots/
+│       ├── dashboard.png
+│       ├── endpoints.png
+│       ├── request-overview.png
+│       ├── request-payload.png
+│       └── retry-attempts.png
 │
 ├── .gitignore
 └── README.md
@@ -225,7 +265,9 @@ The following workflows have been manually tested:
 
 - GitHub: https://github.com/vaish12345678
 - LinkedIn: https://linkedin.com/in/vaishnavi-ambhore-157131335
-- Portfolio: https://vaishnaviiportfolio.netlify.app## AI Development Experience — Code0
+- Portfolio: https://vaishnaviiportfolio.netlify.app
+
+## AI Development Experience — Code0
 
 Code0 was used as an AI-assisted development tool during the Frigga Cloud Software Developer Intern assessment. It helped analyse the project structure, understand implementation workflows, and identify testing and security considerations.
 
