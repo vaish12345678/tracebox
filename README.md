@@ -225,8 +225,57 @@ The following workflows have been manually tested:
 
 - GitHub: https://github.com/vaish12345678
 - LinkedIn: https://linkedin.com/in/vaishnavi-ambhore-157131335
-- Portfolio: https://vaishnaviiportfolio.netlify.app
+- Portfolio: https://vaishnaviiportfolio.netlify.app## AI Development Experience — Code0
 
-## AI Development Experience
+Code0 was used as an AI-assisted development tool during the Frigga Cloud Software Developer Intern assessment. It helped analyse the project structure, understand implementation workflows, and identify testing and security considerations.
 
-This project was developed with AI-assisted tooling as part of the Frigga Cloud Software Developer Intern assessment. Code0 activities, independent verification, and outcomes will be documented here based on actual completed interactions.
+The following five activities were performed using Code0:
+
+### Activity 1: Frontend Dependency Analysis
+
+- **Files inspected:** `client/package.json`
+- **Task:** Analyse frontend dependencies and development tools.
+- **Code0 assistance:** Explained the roles of React, React Router, Axios, Socket.IO Client, Vite, and Tailwind CSS.
+- **Independent verification:** Verified the reported package information against the actual package file using Node.js.
+- **Outcome:** Improved understanding of the frontend technology stack and dependency structure.
+
+### Activity 2: Backend Dependency Analysis
+
+- **Files inspected:** `server/package.json`
+- **Task:** Understand backend dependencies and execution scripts.
+- **Code0 assistance:** Analysed Express, Mongoose, Axios, Socket.IO, JWT, bcrypt, Helmet, and other backend dependencies.
+- **Independent verification:** Checked dependencies, development dependencies, and scripts directly using Node.js.
+- **Outcome:** Improved understanding of backend package responsibilities and application setup.
+
+### Activity 3: Incoming Webhook Workflow Analysis
+
+- **Files inspected:** Webhook routes, controllers, retry services, Socket.IO services, and Request and Endpoint models.
+- **Task:** Understand how incoming webhook requests are received, validated, stored, and processed.
+- **Code0 assistance:** Explained endpoint validation, idempotency handling, MongoDB persistence, real-time notifications, forwarding orchestration, automatic retries, and manual replay.
+- **Independent verification:** Reviewed the retry implementation, including retry limits, exponential backoff, and replay behaviour.
+- **Outcome:** Gained a clearer understanding of the complete incoming webhook processing lifecycle.
+
+### Activity 4: Webhook Forwarding and Security Analysis
+
+- **Files inspected:** `forwardingService.js`, `retryService.js`, `ssrfGuard.js`, and related security utilities.
+- **Task:** Understand webhook forwarding, destination validation, retryable failures, and security controls.
+- **Code0 assistance:** Analysed Axios forwarding, SSRF protection, DNS validation, response handling, retry classification, and header sanitisation.
+- **Independent verification:** Checked the actual source-file locations and reviewed the forwarding and retry implementations.
+- **Outcome:** Improved understanding of forwarding security and identified potential areas for additional security review.
+
+### Activity 5: Testing and Error Handling Analysis
+
+- **Files inspected:** Backend services, webhook controllers, SSRF utilities, frontend pages, package files, and existing README documentation.
+- **Task:** Analyse existing automated testing, error propagation, frontend error states, and testing gaps.
+- **Code0 assistance:** Identified the absence of automated test files and test scripts, and highlighted missing automated coverage for retry logic, SSRF validation, idempotency, rate limiting, and delivery-attempt persistence.
+- **Independent verification:** Compared the findings with the documented manual testing approach and reviewed the referenced source files.
+- **Outcome:** Identified opportunities to improve reliability through automated unit tests, integration tests, and clearer frontend error handling.
+
+### Responsible AI Usage and Verification
+
+- Code0 was used for source-code analysis and technical understanding.
+- Dependency information and retry behaviour were independently checked against the implementation.
+- Existing manual testing was distinguished from automated testing.
+- No source-code modifications were made as part of these five Code0 analysis activities.
+- Potential security issues were treated as review observations rather than confirmed vulnerabilities without further testing.
+- Final verification and development decisions remained the developer's responsibility.
